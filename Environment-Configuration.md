@@ -8,4 +8,3 @@ Prepare Environment
 Open project
 * git clone https://github.com/Arhnt/AdvertPublisher.git
 * IDEA -> Import existing Maven project
-* Import codestyle
